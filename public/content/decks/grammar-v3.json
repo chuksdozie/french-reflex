@@ -1,0 +1,3310 @@
+{
+  "schemaVersion": 1,
+  "id": "grammar-core",
+  "version": 3,
+  "decks": [
+    {
+      "id": "grammar-no-preposition",
+      "name": "Verbs Without Prepositions",
+      "description": "Verbs followed directly by an infinitive.",
+      "color": "#4f46e5",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "isSeed": true
+    },
+    {
+      "id": "grammar-verbs-de",
+      "name": "Verbs Followed by DE",
+      "description": "Build an automatic reflex for de before an infinitive.",
+      "color": "#0d9488",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "isSeed": true
+    },
+    {
+      "id": "grammar-verbs-a",
+      "name": "Verbs Followed by À",
+      "description": "Master verbs and constructions that require à.",
+      "color": "#0284c7",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "isSeed": true
+    },
+    {
+      "id": "grammar-person-constructions",
+      "name": "Verbs Involving Another Person",
+      "description": "Choose the correct pattern when another person is involved.",
+      "color": "#db2777",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "isSeed": true
+    },
+    {
+      "id": "grammar-expressions",
+      "name": "Grammar Expressions",
+      "description": "High-frequency verbal expressions and useful contrasts.",
+      "color": "#7c3aed",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z",
+      "isSeed": true
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "grammar-001",
+      "sourceId": "grammar-001",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "want to",
+      "construction": "vouloir",
+      "structures": [
+        "vouloir + infinitif",
+        "vouloir + nom"
+      ],
+      "example": "Je veux progresser.",
+      "translation": "I want to improve.",
+      "explanation": "vouloir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je veux ___ progresser.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je veux de progresser.",
+      "correction": "Je veux progresser.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-002",
+      "sourceId": "grammar-002",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "can",
+      "construction": "pouvoir",
+      "structures": [
+        "pouvoir + infinitif"
+      ],
+      "example": "Je peux venir.",
+      "translation": "I can come.",
+      "explanation": "pouvoir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je peux ___ venir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je peux de venir.",
+      "correction": "Je peux venir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-003",
+      "sourceId": "grammar-003",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "must",
+      "construction": "devoir",
+      "structures": [
+        "devoir + infinitif"
+      ],
+      "example": "Nous devons agir.",
+      "translation": "We must act.",
+      "explanation": "devoir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Nous devons ___ agir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Nous devons de agir.",
+      "correction": "Nous devons agir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-004",
+      "sourceId": "grammar-004",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "know how to",
+      "construction": "savoir",
+      "structures": [
+        "savoir + infinitif",
+        "savoir + proposition interrogative indirecte"
+      ],
+      "example": "Elle sait conduire.",
+      "translation": "She knows how to drive.",
+      "explanation": "savoir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Elle sait ___ conduire.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Elle sait de conduire.",
+      "correction": "Elle sait conduire.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-005",
+      "sourceId": "grammar-005",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "like to",
+      "construction": "aimer",
+      "structures": [
+        "aimer + infinitif",
+        "aimer + nom"
+      ],
+      "example": "J’aime lire.",
+      "translation": "I like reading.",
+      "explanation": "aimer takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "J’aime ___ lire.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "J’aime de lire.",
+      "correction": "J’aime lire.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-006",
+      "sourceId": "grammar-006",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "love to",
+      "construction": "adorer",
+      "structures": [
+        "adorer + infinitif",
+        "adorer + nom"
+      ],
+      "example": "Il adore cuisiner.",
+      "translation": "He loves cooking.",
+      "explanation": "adorer takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Il adore ___ cuisiner.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Il adore de cuisiner.",
+      "correction": "Il adore cuisiner.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-007",
+      "sourceId": "grammar-007",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "hate to",
+      "construction": "détester",
+      "structures": [
+        "détester + infinitif",
+        "détester + nom"
+      ],
+      "example": "Je déteste attendre.",
+      "translation": "I hate waiting.",
+      "explanation": "détester takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je déteste ___ attendre.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je déteste de attendre.",
+      "correction": "Je déteste attendre.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-008",
+      "sourceId": "grammar-008",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "prefer to",
+      "construction": "préférer",
+      "structures": [
+        "préférer + infinitif",
+        "préférer + nom"
+      ],
+      "example": "Je préfère rester.",
+      "translation": "I prefer to stay.",
+      "explanation": "préférer takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je préfère ___ rester.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je préfère de rester.",
+      "correction": "Je préfère rester.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-009",
+      "sourceId": "grammar-009",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "wish to",
+      "construction": "souhaiter",
+      "structures": [
+        "souhaiter + infinitif",
+        "souhaiter + nom"
+      ],
+      "example": "Je souhaite participer.",
+      "translation": "I wish to participate.",
+      "explanation": "souhaiter takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je souhaite ___ participer.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je souhaite de participer.",
+      "correction": "Je souhaite participer.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-010",
+      "sourceId": "grammar-010",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "hope to",
+      "construction": "espérer",
+      "structures": [
+        "espérer + infinitif"
+      ],
+      "example": "J’espère réussir.",
+      "translation": "I hope to succeed.",
+      "explanation": "espérer takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "J’espère ___ réussir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "J’espère de réussir.",
+      "correction": "J’espère réussir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-011",
+      "sourceId": "grammar-011",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "going to",
+      "construction": "aller",
+      "structures": [
+        "aller + infinitif"
+      ],
+      "example": "Je vais étudier.",
+      "translation": "I am going to study.",
+      "explanation": "aller takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je vais é___ tudier.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je vais éde tudier.",
+      "correction": "Je vais étudier.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-012",
+      "sourceId": "grammar-012",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "come to",
+      "construction": "venir",
+      "structures": [
+        "venir + infinitif"
+      ],
+      "example": "Il vient nous aider.",
+      "translation": "He is coming to help us.",
+      "explanation": "venir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Il vient nous ___ aider.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Il vient nous de aider.",
+      "correction": "Il vient nous aider.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-013",
+      "sourceId": "grammar-013",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "be necessary",
+      "construction": "falloir",
+      "structures": [
+        "il faut + infinitif",
+        "il faut + nom"
+      ],
+      "example": "Il faut réfléchir.",
+      "translation": "We need to think.",
+      "explanation": "falloir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Il faut ___ réfléchir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Il faut de réfléchir.",
+      "correction": "Il faut réfléchir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-014",
+      "sourceId": "grammar-014",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "intend to",
+      "construction": "compter",
+      "structures": [
+        "compter + infinitif"
+      ],
+      "example": "Je compte partir.",
+      "translation": "I intend to leave.",
+      "explanation": "compter takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je compte ___ partir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je compte de partir.",
+      "correction": "Je compte partir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-015",
+      "sourceId": "grammar-015",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "dare to",
+      "construction": "oser",
+      "structures": [
+        "oser + infinitif"
+      ],
+      "example": "Elle ose parler.",
+      "translation": "She dares to speak.",
+      "explanation": "oser takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Elle ose ___ parler.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Elle ose de parler.",
+      "correction": "Elle ose parler.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-016",
+      "sourceId": "grammar-016",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "wish to",
+      "construction": "désirer",
+      "structures": [
+        "désirer + infinitif"
+      ],
+      "example": "Je désire apprendre.",
+      "translation": "I wish to learn.",
+      "explanation": "désirer takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je désire ___ apprendre.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je désire de apprendre.",
+      "correction": "Je désire apprendre.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-017",
+      "sourceId": "grammar-017",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "intend to",
+      "construction": "penser",
+      "structures": [
+        "penser + infinitif"
+      ],
+      "example": "Je pense venir.",
+      "translation": "I intend to come.",
+      "explanation": "penser takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je pense ___ venir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je pense de venir.",
+      "correction": "Je pense venir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-018",
+      "sourceId": "grammar-018",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "seem to",
+      "construction": "sembler",
+      "structures": [
+        "sembler + infinitif"
+      ],
+      "example": "Il semble comprendre.",
+      "translation": "He seems to understand.",
+      "explanation": "sembler takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Il semble ___ comprendre.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Il semble de comprendre.",
+      "correction": "Il semble comprendre.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-019",
+      "sourceId": "grammar-019",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "appear to",
+      "construction": "paraître",
+      "structures": [
+        "paraître + infinitif"
+      ],
+      "example": "Elle paraît hésiter.",
+      "translation": "She appears to hesitate.",
+      "explanation": "paraître takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Elle paraît ___ hésiter.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Elle paraît de hésiter.",
+      "correction": "Elle paraît hésiter.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-020",
+      "sourceId": "grammar-020",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "almost do",
+      "construction": "faillir",
+      "structures": [
+        "faillir + infinitif"
+      ],
+      "example": "J’ai failli tomber.",
+      "translation": "I almost fell.",
+      "explanation": "faillir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "J’ai failli ___ tomber.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "J’ai failli de tomber.",
+      "correction": "J’ai failli tomber.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-021",
+      "sourceId": "grammar-021",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "make / have done",
+      "construction": "faire",
+      "structures": [
+        "faire + infinitif",
+        "faire + infinitif (construction causative)"
+      ],
+      "example": "Cela fait réfléchir.",
+      "translation": "That makes you think.",
+      "explanation": "faire takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Cela fait ___ réfléchir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Cela fait de réfléchir.",
+      "correction": "Cela fait réfléchir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-022",
+      "sourceId": "grammar-022",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "let",
+      "construction": "laisser",
+      "structures": [
+        "laisser quelqu’un + infinitif"
+      ],
+      "example": "Laisse-moi parler.",
+      "translation": "Let me speak.",
+      "explanation": "laisser takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Laisse-moi ___ parler.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Laisse-moi de parler.",
+      "correction": "Laisse-moi parler.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-023",
+      "sourceId": "grammar-023",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "see someone do",
+      "construction": "voir",
+      "structures": [
+        "voir quelqu’un + infinitif"
+      ],
+      "example": "Je le vois courir.",
+      "translation": "I see him running.",
+      "explanation": "voir takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je le vois ___ courir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je le vois de courir.",
+      "correction": "Je le vois courir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-024",
+      "sourceId": "grammar-024",
+      "deckId": "grammar-no-preposition",
+      "category": "Verbs without prepositions",
+      "meaning": "hear someone do",
+      "construction": "entendre",
+      "structures": [
+        "entendre quelqu’un + infinitif"
+      ],
+      "example": "Je l’entends chanter.",
+      "translation": "I hear him singing.",
+      "explanation": "entendre takes a following infinitive directly, without à or de.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "none",
+        "no-preposition"
+      ],
+      "difficulty": 1,
+      "blankSentence": "Je l’entends ___ chanter.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je l’entends de chanter.",
+      "correction": "Je l’entends chanter.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-025",
+      "sourceId": "grammar-025",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "risk",
+      "construction": "risquer de",
+      "structures": [
+        "risquer de + infinitif",
+        "risquer + nom"
+      ],
+      "example": "Nous risquons d’oublier.",
+      "translation": "We risk forgetting.",
+      "explanation": "risquer de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Nous risquons ___ oublier.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Nous risquons à oublier.",
+      "correction": "Nous risquons d’oublier.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-026",
+      "sourceId": "grammar-026",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "try to",
+      "construction": "essayer de",
+      "structures": [
+        "essayer de + infinitif"
+      ],
+      "example": "J’essaie de comprendre.",
+      "translation": "I am trying to understand.",
+      "explanation": "essayer de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "J’essaie ___ comprendre.",
+      "blankAnswer": "de",
+      "incorrectSentence": "J’essaie à comprendre.",
+      "correction": "J’essaie de comprendre.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-027",
+      "sourceId": "grammar-027",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "decide to",
+      "construction": "décider de",
+      "structures": [
+        "décider de + infinitif"
+      ],
+      "example": "Il décide de partir.",
+      "translation": "He decides to leave.",
+      "explanation": "décider de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il décide ___ partir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il décide à partir.",
+      "correction": "Il décide de partir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-028",
+      "sourceId": "grammar-028",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "avoid",
+      "construction": "éviter de",
+      "structures": [
+        "éviter de + infinitif",
+        "éviter + nom"
+      ],
+      "example": "Évitons de gaspiller.",
+      "translation": "Let us avoid wasting.",
+      "explanation": "éviter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Évitons ___ gaspiller.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Évitons à gaspiller.",
+      "correction": "Évitons de gaspiller.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-029",
+      "sourceId": "grammar-029",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "stop",
+      "construction": "arrêter de",
+      "structures": [
+        "arrêter de + infinitif",
+        "arrêter + nom"
+      ],
+      "example": "Il arrête de fumer.",
+      "translation": "He stops smoking.",
+      "explanation": "arrêter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il arrête ___ fumer.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il arrête à fumer.",
+      "correction": "Il arrête de fumer.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-030",
+      "sourceId": "grammar-030",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "cease",
+      "construction": "cesser de",
+      "structures": [
+        "cesser de + infinitif"
+      ],
+      "example": "Elle cesse de parler.",
+      "translation": "She stops speaking.",
+      "explanation": "cesser de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Elle cesse ___ parler.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Elle cesse à parler.",
+      "correction": "Elle cesse de parler.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-031",
+      "sourceId": "grammar-031",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "finish",
+      "construction": "finir de",
+      "structures": [
+        "finir de + infinitif",
+        "finir + nom"
+      ],
+      "example": "Je finis de travailler.",
+      "translation": "I finish working.",
+      "explanation": "finir de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je finis ___ travailler.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je finis à travailler.",
+      "correction": "Je finis de travailler.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-032",
+      "sourceId": "grammar-032",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "forget to",
+      "construction": "oublier de",
+      "structures": [
+        "oublier de + infinitif",
+        "oublier + nom"
+      ],
+      "example": "J’oublie de répondre.",
+      "translation": "I forget to reply.",
+      "explanation": "oublier de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "J’oublie ___ répondre.",
+      "blankAnswer": "de",
+      "incorrectSentence": "J’oublie à répondre.",
+      "correction": "J’oublie de répondre.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-033",
+      "sourceId": "grammar-033",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "refuse to",
+      "construction": "refuser de",
+      "structures": [
+        "refuser de + infinitif",
+        "refuser + nom"
+      ],
+      "example": "Il refuse de payer.",
+      "translation": "He refuses to pay.",
+      "explanation": "refuser de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il refuse ___ payer.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il refuse à payer.",
+      "correction": "Il refuse de payer.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-034",
+      "sourceId": "grammar-034",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "agree to",
+      "construction": "accepter de",
+      "structures": [
+        "accepter de + infinitif",
+        "accepter + nom"
+      ],
+      "example": "Elle accepte de venir.",
+      "translation": "She agrees to come.",
+      "explanation": "accepter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Elle accepte ___ venir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Elle accepte à venir.",
+      "correction": "Elle accepte de venir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-035",
+      "sourceId": "grammar-035",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "choose to",
+      "construction": "choisir de",
+      "structures": [
+        "choisir de + infinitif",
+        "choisir + nom"
+      ],
+      "example": "Je choisis de rester.",
+      "translation": "I choose to stay.",
+      "explanation": "choisir de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je choisis ___ rester.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je choisis à rester.",
+      "correction": "Je choisis de rester.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-036",
+      "sourceId": "grammar-036",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "consider",
+      "construction": "envisager de",
+      "structures": [
+        "envisager de + infinitif",
+        "envisager + nom"
+      ],
+      "example": "Nous envisageons de déménager.",
+      "translation": "We are considering moving.",
+      "explanation": "envisager de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Nous envisageons ___ déménager.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Nous envisageons à déménager.",
+      "correction": "Nous envisageons de déménager.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-037",
+      "sourceId": "grammar-037",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "promise to",
+      "construction": "promettre de",
+      "structures": [
+        "promettre de + infinitif",
+        "promettre à quelqu’un de + infinitif"
+      ],
+      "example": "Je promets de revenir.",
+      "translation": "I promise to come back.",
+      "explanation": "promettre de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je promets ___ revenir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je promets à revenir.",
+      "correction": "Je promets de revenir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-038",
+      "sourceId": "grammar-038",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "regret",
+      "construction": "regretter de",
+      "structures": [
+        "regretter de + infinitif",
+        "regretter + nom",
+        "regretter de + infinitif passé"
+      ],
+      "example": "Je regrette d’avoir menti.",
+      "translation": "I regret having lied.",
+      "explanation": "regretter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je regrette ___ avoir menti.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Je regrette à avoir menti.",
+      "correction": "Je regrette d’avoir menti.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-039",
+      "sourceId": "grammar-039",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "threaten to",
+      "construction": "menacer de",
+      "structures": [
+        "menacer de + infinitif"
+      ],
+      "example": "Il menace de partir.",
+      "translation": "He threatens to leave.",
+      "explanation": "menacer de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il menace ___ partir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il menace à partir.",
+      "correction": "Il menace de partir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-040",
+      "sourceId": "grammar-040",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "attempt to",
+      "construction": "tenter de",
+      "structures": [
+        "tenter de + infinitif"
+      ],
+      "example": "Elle tente de négocier.",
+      "translation": "She attempts to negotiate.",
+      "explanation": "tenter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Elle tente ___ négocier.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Elle tente à négocier.",
+      "correction": "Elle tente de négocier.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-041",
+      "sourceId": "grammar-041",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "deserve to",
+      "construction": "mériter de",
+      "structures": [
+        "mériter de + infinitif"
+      ],
+      "example": "Il mérite de gagner.",
+      "translation": "He deserves to win.",
+      "explanation": "mériter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il mérite ___ gagner.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il mérite à gagner.",
+      "correction": "Il mérite de gagner.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-042",
+      "sourceId": "grammar-042",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "allow oneself to",
+      "construction": "se permettre de",
+      "structures": [
+        "se permettre de + infinitif"
+      ],
+      "example": "Je me permets de vous écrire.",
+      "translation": "I am taking the liberty of writing to you.",
+      "explanation": "se permettre de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je me permets ___ vous écrire.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je me permets à vous écrire.",
+      "correction": "Je me permets de vous écrire.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-043",
+      "sourceId": "grammar-043",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "be content to",
+      "construction": "se contenter de",
+      "structures": [
+        "se contenter de + infinitif",
+        "se contenter de + nom"
+      ],
+      "example": "Il se contente d’observer.",
+      "translation": "He is content just to observe.",
+      "explanation": "se contenter de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il se contente ___ observer.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Il se contente à observer.",
+      "correction": "Il se contente d’observer.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-044",
+      "sourceId": "grammar-044",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "strive to",
+      "construction": "s’efforcer de",
+      "structures": [
+        "s’efforcer de + infinitif"
+      ],
+      "example": "Je m’efforce de progresser.",
+      "translation": "I am striving to improve.",
+      "explanation": "s’efforcer de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je m’efforce ___ progresser.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je m’efforce à progresser.",
+      "correction": "Je m’efforce de progresser.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-045",
+      "sourceId": "grammar-045",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "it is appropriate to",
+      "construction": "il convient de",
+      "structures": [
+        "il convient de + infinitif"
+      ],
+      "example": "Il convient de vérifier.",
+      "translation": "It is advisable to check.",
+      "explanation": "il convient de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il convient ___ vérifier.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il convient à vérifier.",
+      "correction": "Il convient de vérifier.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-046",
+      "sourceId": "grammar-046",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "suggest doing",
+      "construction": "proposer de",
+      "structures": [
+        "proposer de + infinitif",
+        "proposer + nom",
+        "proposer à quelqu’un de + infinitif"
+      ],
+      "example": "Je propose de reporter.",
+      "translation": "I suggest postponing.",
+      "explanation": "proposer de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je propose ___ reporter.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je propose à reporter.",
+      "correction": "Je propose de reporter.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-047",
+      "sourceId": "grammar-047",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "dream of",
+      "construction": "rêver de",
+      "structures": [
+        "rêver de + infinitif",
+        "rêver de + nom"
+      ],
+      "example": "Elle rêve de voyager.",
+      "translation": "She dreams of travelling.",
+      "explanation": "rêver de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Elle rêve ___ voyager.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Elle rêve à voyager.",
+      "correction": "Elle rêve de voyager.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-048",
+      "sourceId": "grammar-048",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "hurry to",
+      "construction": "se dépêcher de",
+      "structures": [
+        "se dépêcher de + infinitif"
+      ],
+      "example": "Dépêche-toi de finir.",
+      "translation": "Hurry up and finish.",
+      "explanation": "se dépêcher de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Dépêche-toi ___ finir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Dépêche-toi à finir.",
+      "correction": "Dépêche-toi de finir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-049",
+      "sourceId": "grammar-049",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "neglect to",
+      "construction": "négliger de",
+      "structures": [
+        "négliger de + infinitif"
+      ],
+      "example": "Il néglige de vérifier.",
+      "translation": "He neglects to check.",
+      "explanation": "négliger de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il néglige ___ vérifier.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il néglige à vérifier.",
+      "correction": "Il néglige de vérifier.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-050",
+      "sourceId": "grammar-050",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "have just done",
+      "construction": "venir de",
+      "structures": [
+        "venir de + infinitif"
+      ],
+      "example": "Je viens de manger.",
+      "translation": "I have just eaten.",
+      "explanation": "venir de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je viens ___ manger.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je viens à manger.",
+      "correction": "Je viens de manger.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-051",
+      "sourceId": "grammar-051",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "remember doing",
+      "construction": "se souvenir de",
+      "structures": [
+        "se souvenir de + infinitif",
+        "se souvenir de + nom",
+        "se souvenir de + infinitif passé"
+      ],
+      "example": "Je me souviens d’avoir appelé.",
+      "translation": "I remember having called.",
+      "explanation": "se souvenir de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Je me souviens ___ avoir appelé.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Je me souviens à avoir appelé.",
+      "correction": "Je me souviens d’avoir appelé.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-052",
+      "sourceId": "grammar-052",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "refrain from",
+      "construction": "s’abstenir de",
+      "structures": [
+        "s’abstenir de + infinitif",
+        "s’abstenir de + nom"
+      ],
+      "example": "Il s’abstient de commenter.",
+      "translation": "He refrains from commenting.",
+      "explanation": "s’abstenir de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il s’abstient ___ commenter.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il s’abstient à commenter.",
+      "correction": "Il s’abstient de commenter.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-053",
+      "sourceId": "grammar-053",
+      "deckId": "grammar-verbs-de",
+      "category": "Verbs followed by DE",
+      "meaning": "pretend to",
+      "construction": "faire semblant de",
+      "structures": [
+        "faire semblant de + infinitif"
+      ],
+      "example": "Il fait semblant de dormir.",
+      "translation": "He pretends to be asleep.",
+      "explanation": "faire semblant de is followed by de before an infinitive; de becomes d’ before a vowel or mute h.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "de",
+        "de"
+      ],
+      "difficulty": 2,
+      "blankSentence": "Il fait semblant ___ dormir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il fait semblant à dormir.",
+      "correction": "Il fait semblant de dormir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-054",
+      "sourceId": "grammar-054",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "learn to",
+      "construction": "apprendre à",
+      "structures": [
+        "apprendre à + infinitif",
+        "apprendre + nom",
+        "apprendre à quelqu’un à + infinitif"
+      ],
+      "example": "J’apprends à parler.",
+      "translation": "I am learning to speak.",
+      "explanation": "apprendre à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-055",
+      "sourceId": "grammar-055",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "begin to",
+      "construction": "commencer à",
+      "structures": [
+        "commencer à + infinitif",
+        "commencer + nom",
+        "commencer de + infinitif"
+      ],
+      "example": "Il commence à pleuvoir.",
+      "translation": "It is beginning to rain.",
+      "explanation": "commencer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-056",
+      "sourceId": "grammar-056",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "seek to",
+      "construction": "chercher à",
+      "structures": [
+        "chercher à + infinitif",
+        "chercher + nom"
+      ],
+      "example": "Je cherche à comprendre.",
+      "translation": "I am trying to understand.",
+      "explanation": "chercher à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-057",
+      "sourceId": "grammar-057",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "succeed in",
+      "construction": "réussir à",
+      "structures": [
+        "réussir à + infinitif"
+      ],
+      "example": "Elle réussit à convaincre.",
+      "translation": "She succeeds in convincing them.",
+      "explanation": "réussir à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-058",
+      "sourceId": "grammar-058",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "manage to",
+      "construction": "parvenir à",
+      "structures": [
+        "parvenir à + infinitif"
+      ],
+      "example": "Nous parvenons à avancer.",
+      "translation": "We are managing to move forward.",
+      "explanation": "parvenir à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-059",
+      "sourceId": "grammar-059",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "manage to",
+      "construction": "arriver à",
+      "structures": [
+        "arriver à + infinitif"
+      ],
+      "example": "J’arrive à comprendre.",
+      "translation": "I manage to understand.",
+      "explanation": "arriver à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-060",
+      "sourceId": "grammar-060",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "hesitate to",
+      "construction": "hésiter à",
+      "structures": [
+        "hésiter à + infinitif"
+      ],
+      "example": "Il hésite à répondre.",
+      "translation": "He hesitates to answer.",
+      "explanation": "hésiter à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-061",
+      "sourceId": "grammar-061",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "continue to",
+      "construction": "continuer à",
+      "structures": [
+        "continuer à + infinitif",
+        "continuer de + infinitif",
+        "continuer + nom"
+      ],
+      "example": "Je continue à étudier.",
+      "translation": "I continue studying.",
+      "explanation": "continuer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-062",
+      "sourceId": "grammar-062",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "contribute to",
+      "construction": "contribuer à",
+      "structures": [
+        "contribuer à + infinitif",
+        "contribuer à + nom"
+      ],
+      "example": "Cela contribue à réduire les coûts.",
+      "translation": "That helps reduce costs.",
+      "explanation": "contribuer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-063",
+      "sourceId": "grammar-063",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "get used to",
+      "construction": "s’habituer à",
+      "structures": [
+        "s’habituer à + infinitif",
+        "s’habituer à + nom"
+      ],
+      "example": "Je m’habitue à parler.",
+      "translation": "I am getting used to speaking.",
+      "explanation": "s’habituer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-064",
+      "sourceId": "grammar-064",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "prepare to",
+      "construction": "se préparer à",
+      "structures": [
+        "se préparer à + infinitif",
+        "se préparer à + nom"
+      ],
+      "example": "Elle se prépare à partir.",
+      "translation": "She is preparing to leave.",
+      "explanation": "se préparer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-065",
+      "sourceId": "grammar-065",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "give up",
+      "construction": "renoncer à",
+      "structures": [
+        "renoncer à + infinitif",
+        "renoncer à + nom"
+      ],
+      "example": "Il renonce à voyager.",
+      "translation": "He gives up travelling.",
+      "explanation": "renoncer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-066",
+      "sourceId": "grammar-066",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "commit to",
+      "construction": "s’engager à",
+      "structures": [
+        "s’engager à + infinitif"
+      ],
+      "example": "Nous nous engageons à agir.",
+      "translation": "We commit to taking action.",
+      "explanation": "s’engager à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-067",
+      "sourceId": "grammar-067",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "ensure",
+      "construction": "veiller à",
+      "structures": [
+        "veiller à + infinitif",
+        "veiller à + nom"
+      ],
+      "example": "Veillons à respecter les règles.",
+      "translation": "Let us make sure to follow the rules.",
+      "explanation": "veiller à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-068",
+      "sourceId": "grammar-068",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "tend to",
+      "construction": "tendre à",
+      "structures": [
+        "tendre à + infinitif"
+      ],
+      "example": "Cela tend à disparaître.",
+      "translation": "That tends to disappear.",
+      "explanation": "tendre à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-069",
+      "sourceId": "grammar-069",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "consist in",
+      "construction": "consister à",
+      "structures": [
+        "consister à + infinitif",
+        "consister en + nom"
+      ],
+      "example": "Le but consiste à informer.",
+      "translation": "The aim is to inform.",
+      "explanation": "consister à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-070",
+      "sourceId": "grammar-070",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "be keen to",
+      "construction": "tenir à",
+      "structures": [
+        "tenir à + infinitif",
+        "tenir à + nom"
+      ],
+      "example": "Je tiens à vous remercier.",
+      "translation": "I would like to thank you.",
+      "explanation": "tenir à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-071",
+      "sourceId": "grammar-071",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "aspire to",
+      "construction": "aspirer à",
+      "structures": [
+        "aspirer à + infinitif",
+        "aspirer à + nom"
+      ],
+      "example": "Elle aspire à réussir.",
+      "translation": "She aspires to succeed.",
+      "explanation": "aspirer à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-072",
+      "sourceId": "grammar-072",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "aim to",
+      "construction": "viser à",
+      "structures": [
+        "viser à + infinitif"
+      ],
+      "example": "Cette mesure vise à aider.",
+      "translation": "This measure aims to help.",
+      "explanation": "viser à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-073",
+      "sourceId": "grammar-073",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "remember to",
+      "construction": "penser à",
+      "structures": [
+        "penser à + infinitif",
+        "penser à + nom"
+      ],
+      "example": "Pense à fermer la porte.",
+      "translation": "Remember to close the door.",
+      "explanation": "penser à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-074",
+      "sourceId": "grammar-074",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "be used to",
+      "construction": "servir à",
+      "structures": [
+        "servir à + infinitif",
+        "servir à + nom"
+      ],
+      "example": "Cela sert à mesurer.",
+      "translation": "That is used for measuring.",
+      "explanation": "servir à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-075",
+      "sourceId": "grammar-075",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "start doing",
+      "construction": "se mettre à",
+      "structures": [
+        "se mettre à + infinitif"
+      ],
+      "example": "Il se met à rire.",
+      "translation": "He starts laughing.",
+      "explanation": "se mettre à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-076",
+      "sourceId": "grammar-076",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "expect to",
+      "construction": "s’attendre à",
+      "structures": [
+        "s’attendre à + infinitif",
+        "s’attendre à + nom"
+      ],
+      "example": "Je m’attends à réussir.",
+      "translation": "I expect to succeed.",
+      "explanation": "s’attendre à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-077",
+      "sourceId": "grammar-077",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "be about to",
+      "construction": "s’apprêter à",
+      "structures": [
+        "s’apprêter à + infinitif"
+      ],
+      "example": "Elle s’apprête à sortir.",
+      "translation": "She is about to go out.",
+      "explanation": "s’apprêter à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-078",
+      "sourceId": "grammar-078",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "consent to",
+      "construction": "consentir à",
+      "structures": [
+        "consentir à + infinitif",
+        "consentir à + nom"
+      ],
+      "example": "Il consent à négocier.",
+      "translation": "He agrees to negotiate.",
+      "explanation": "consentir à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-079",
+      "sourceId": "grammar-079",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "make up one’s mind to",
+      "construction": "se décider à",
+      "structures": [
+        "se décider à + infinitif"
+      ],
+      "example": "Il se décide à agir.",
+      "translation": "He makes up his mind to act.",
+      "explanation": "se décider à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-080",
+      "sourceId": "grammar-080",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "have fun doing",
+      "construction": "s’amuser à",
+      "structures": [
+        "s’amuser à + infinitif"
+      ],
+      "example": "Ils s’amusent à dessiner.",
+      "translation": "They have fun drawing.",
+      "explanation": "s’amuser à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-081",
+      "sourceId": "grammar-081",
+      "deckId": "grammar-verbs-a",
+      "category": "Verbs followed by À",
+      "meaning": "have to",
+      "construction": "avoir à",
+      "structures": [
+        "avoir à + infinitif"
+      ],
+      "example": "J’ai à terminer ce dossier.",
+      "translation": "I have to finish this file.",
+      "explanation": "avoir à is followed by à before an infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "a",
+        "à"
+      ],
+      "difficulty": 2,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-082",
+      "sourceId": "grammar-082",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "help someone to",
+      "construction": "aider qqn à",
+      "structures": [
+        "aider quelqu’un à + infinitif",
+        "aider quelqu’un"
+      ],
+      "example": "Je l’aide à comprendre.",
+      "translation": "I help him understand.",
+      "explanation": "aider qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-083",
+      "sourceId": "grammar-083",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "encourage someone to",
+      "construction": "encourager qqn à",
+      "structures": [
+        "encourager quelqu’un à + infinitif"
+      ],
+      "example": "Je l’encourage à lire.",
+      "translation": "I encourage him to read.",
+      "explanation": "encourager qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-084",
+      "sourceId": "grammar-084",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "urge someone to",
+      "construction": "inciter qqn à",
+      "structures": [
+        "inciter quelqu’un à + infinitif"
+      ],
+      "example": "On les incite à voter.",
+      "translation": "They are encouraged to vote.",
+      "explanation": "inciter qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-085",
+      "sourceId": "grammar-085",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "force someone to",
+      "construction": "obliger qqn à",
+      "structures": [
+        "obliger quelqu’un à + infinitif"
+      ],
+      "example": "On les oblige à venir.",
+      "translation": "They are forced to come.",
+      "explanation": "obliger qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-086",
+      "sourceId": "grammar-086",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "allow someone to",
+      "construction": "autoriser qqn à",
+      "structures": [
+        "autoriser quelqu’un à + infinitif"
+      ],
+      "example": "Je l’autorise à sortir.",
+      "translation": "I allow him to go out.",
+      "explanation": "autoriser qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-087",
+      "sourceId": "grammar-087",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "invite someone to",
+      "construction": "inviter qqn à",
+      "structures": [
+        "inviter quelqu’un à + infinitif"
+      ],
+      "example": "Je l’invite à participer.",
+      "translation": "I invite him to participate.",
+      "explanation": "inviter qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-088",
+      "sourceId": "grammar-088",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "lead someone to",
+      "construction": "amener qqn à",
+      "structures": [
+        "amener quelqu’un à + infinitif"
+      ],
+      "example": "Cela nous amène à réfléchir.",
+      "translation": "That leads us to reflect.",
+      "explanation": "amener qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-089",
+      "sourceId": "grammar-089",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "push someone to",
+      "construction": "pousser qqn à",
+      "structures": [
+        "pousser quelqu’un à + infinitif"
+      ],
+      "example": "Cela le pousse à agir.",
+      "translation": "That pushes him to act.",
+      "explanation": "pousser qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-090",
+      "sourceId": "grammar-090",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "enable someone to",
+      "construction": "permettre à qqn de",
+      "structures": [
+        "permettre à quelqu’un de + infinitif",
+        "permettre + nom",
+        "permettre quelque chose à quelqu’un"
+      ],
+      "example": "Cela lui permet de progresser.",
+      "translation": "That enables him to improve.",
+      "explanation": "permettre à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Cela lui permet ___ progresser.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Cela lui permet à progresser.",
+      "correction": "Cela lui permet de progresser.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-091",
+      "sourceId": "grammar-091",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "advise someone to",
+      "construction": "conseiller à qqn de",
+      "structures": [
+        "conseiller à quelqu’un de + infinitif",
+        "conseiller quelque chose à quelqu’un"
+      ],
+      "example": "Je lui conseille de lire.",
+      "translation": "I advise him to read.",
+      "explanation": "conseiller à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je lui conseille ___ lire.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je lui conseille à lire.",
+      "correction": "Je lui conseille de lire.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-092",
+      "sourceId": "grammar-092",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "ask someone to",
+      "construction": "demander à qqn de",
+      "structures": [
+        "demander à quelqu’un de + infinitif",
+        "demander quelque chose à quelqu’un"
+      ],
+      "example": "Je lui demande de venir.",
+      "translation": "I ask him to come.",
+      "explanation": "demander à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je lui demande ___ venir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je lui demande à venir.",
+      "correction": "Je lui demande de venir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-093",
+      "sourceId": "grammar-093",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "forbid someone to",
+      "construction": "interdire à qqn de",
+      "structures": [
+        "interdire à quelqu’un de + infinitif",
+        "interdire quelque chose à quelqu’un"
+      ],
+      "example": "On leur interdit de fumer.",
+      "translation": "They are forbidden to smoke.",
+      "explanation": "interdire à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "On leur interdit ___ fumer.",
+      "blankAnswer": "de",
+      "incorrectSentence": "On leur interdit à fumer.",
+      "correction": "On leur interdit de fumer.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-094",
+      "sourceId": "grammar-094",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "tell someone to",
+      "construction": "dire à qqn de",
+      "structures": [
+        "dire à quelqu’un de + infinitif",
+        "dire quelque chose à quelqu’un"
+      ],
+      "example": "Je lui dis de partir.",
+      "translation": "I tell him to leave.",
+      "explanation": "dire à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je lui dis ___ partir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je lui dis à partir.",
+      "correction": "Je lui dis de partir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-095",
+      "sourceId": "grammar-095",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "order someone to",
+      "construction": "ordonner à qqn de",
+      "structures": [
+        "ordonner à quelqu’un de + infinitif"
+      ],
+      "example": "Il leur ordonne de sortir.",
+      "translation": "He orders them to go out.",
+      "explanation": "ordonner à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Il leur ordonne ___ sortir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il leur ordonne à sortir.",
+      "correction": "Il leur ordonne de sortir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-096",
+      "sourceId": "grammar-096",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "suggest to someone",
+      "construction": "proposer à qqn de",
+      "structures": [
+        "proposer à quelqu’un de + infinitif",
+        "proposer quelque chose à quelqu’un"
+      ],
+      "example": "Je lui propose de venir.",
+      "translation": "I suggest that he come.",
+      "explanation": "proposer à qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je lui propose ___ venir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je lui propose à venir.",
+      "correction": "Je lui propose de venir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-097",
+      "sourceId": "grammar-097",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "teach someone to",
+      "construction": "apprendre à qqn à",
+      "structures": [
+        "apprendre à quelqu’un à + infinitif",
+        "apprendre quelque chose à quelqu’un"
+      ],
+      "example": "Je lui apprends à nager.",
+      "translation": "I teach him to swim.",
+      "explanation": "apprendre à qqn à uses the person as an object and introduces the following action with à.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "person",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-098",
+      "sourceId": "grammar-098",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "prevent someone from",
+      "construction": "empêcher qqn de",
+      "structures": [
+        "empêcher quelqu’un de + infinitif"
+      ],
+      "example": "Cela l’empêche de dormir.",
+      "translation": "That prevents him from sleeping.",
+      "explanation": "empêcher qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Cela l’empêche ___ dormir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Cela l’empêche à dormir.",
+      "correction": "Cela l’empêche de dormir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-099",
+      "sourceId": "grammar-099",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "convince someone to",
+      "construction": "convaincre qqn de",
+      "structures": [
+        "convaincre quelqu’un de + infinitif"
+      ],
+      "example": "Je le convaincs de rester.",
+      "translation": "I convince him to stay.",
+      "explanation": "convaincre qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je le convaincs ___ rester.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je le convaincs à rester.",
+      "correction": "Je le convaincs de rester.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-100",
+      "sourceId": "grammar-100",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "persuade someone to",
+      "construction": "persuader qqn de",
+      "structures": [
+        "persuader quelqu’un de + infinitif"
+      ],
+      "example": "Elle le persuade de venir.",
+      "translation": "She persuades him to come.",
+      "explanation": "persuader qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Elle le persuade ___ venir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Elle le persuade à venir.",
+      "correction": "Elle le persuade de venir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-101",
+      "sourceId": "grammar-101",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "request someone to",
+      "construction": "prier qqn de",
+      "structures": [
+        "prier quelqu’un de + infinitif"
+      ],
+      "example": "Je vous prie de patienter.",
+      "translation": "Please wait.",
+      "explanation": "prier qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je vous prie ___ patienter.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je vous prie à patienter.",
+      "correction": "Je vous prie de patienter.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-102",
+      "sourceId": "grammar-102",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "thank someone for",
+      "construction": "remercier qqn de",
+      "structures": [
+        "remercier quelqu’un de + infinitif",
+        "remercier quelqu’un de + infinitif passé",
+        "remercier quelqu’un pour + nom"
+      ],
+      "example": "Je vous remercie d’être venu.",
+      "translation": "Thank you for coming.",
+      "explanation": "remercier qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je vous remercie ___ être venu.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Je vous remercie à être venu.",
+      "correction": "Je vous remercie d’être venu.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-103",
+      "sourceId": "grammar-103",
+      "deckId": "grammar-person-constructions",
+      "category": "Verbs involving another person",
+      "meaning": "accuse someone of",
+      "construction": "accuser qqn de",
+      "structures": [
+        "accuser quelqu’un de + infinitif",
+        "accuser quelqu’un de + nom",
+        "accuser quelqu’un de + infinitif passé"
+      ],
+      "example": "On l’accuse d’avoir menti.",
+      "translation": "He is accused of having lied.",
+      "explanation": "accuser qqn de uses the person as an object and introduces the following action with de.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "person",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "On l’accuse ___ avoir menti.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "On l’accuse à avoir menti.",
+      "correction": "On l’accuse d’avoir menti.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-104",
+      "sourceId": "grammar-104",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "need to",
+      "construction": "avoir besoin de",
+      "structures": [
+        "avoir besoin de + infinitif",
+        "avoir besoin de + nom"
+      ],
+      "example": "J’ai besoin de dormir.",
+      "translation": "I need to sleep.",
+      "explanation": "avoir besoin de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "J’ai besoin ___ dormir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "J’ai besoin à dormir.",
+      "correction": "J’ai besoin de dormir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-105",
+      "sourceId": "grammar-105",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "feel like",
+      "construction": "avoir envie de",
+      "structures": [
+        "avoir envie de + infinitif",
+        "avoir envie de + nom"
+      ],
+      "example": "J’ai envie de sortir.",
+      "translation": "I feel like going out.",
+      "explanation": "avoir envie de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "J’ai envie ___ sortir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "J’ai envie à sortir.",
+      "correction": "J’ai envie de sortir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-106",
+      "sourceId": "grammar-106",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "be afraid to",
+      "construction": "avoir peur de",
+      "structures": [
+        "avoir peur de + infinitif",
+        "avoir peur de + nom"
+      ],
+      "example": "Il a peur d’échouer.",
+      "translation": "He is afraid of failing.",
+      "explanation": "avoir peur de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Il a peur ___ échouer.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Il a peur à échouer.",
+      "correction": "Il a peur d’échouer.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-107",
+      "sourceId": "grammar-107",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "tend to",
+      "construction": "avoir tendance à",
+      "structures": [
+        "avoir tendance à + infinitif"
+      ],
+      "example": "On a tendance à oublier.",
+      "translation": "We tend to forget.",
+      "explanation": "avoir tendance à requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-108",
+      "sourceId": "grammar-108",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "struggle to",
+      "construction": "avoir du mal à",
+      "structures": [
+        "avoir du mal à + infinitif"
+      ],
+      "example": "J’ai du mal à parler.",
+      "translation": "I struggle to speak.",
+      "explanation": "avoir du mal à requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-109",
+      "sourceId": "grammar-109",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "be capable of",
+      "construction": "être capable de",
+      "structures": [
+        "être capable de + infinitif",
+        "être capable de + nom"
+      ],
+      "example": "Je suis capable de réussir.",
+      "translation": "I am capable of succeeding.",
+      "explanation": "être capable de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je suis capable ___ réussir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je suis capable à réussir.",
+      "correction": "Je suis capable de réussir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-110",
+      "sourceId": "grammar-110",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "be ready to",
+      "construction": "être prêt à",
+      "structures": [
+        "être prêt à + infinitif"
+      ],
+      "example": "Je suis prêt à partir.",
+      "translation": "I am ready to leave.",
+      "explanation": "être prêt à requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-111",
+      "sourceId": "grammar-111",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "have to",
+      "construction": "être obligé de",
+      "structures": [
+        "être obligé de + infinitif"
+      ],
+      "example": "Je suis obligé de partir.",
+      "translation": "I have to leave.",
+      "explanation": "être obligé de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je suis obligé ___ partir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je suis obligé à partir.",
+      "correction": "Je suis obligé de partir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-112",
+      "sourceId": "grammar-112",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "be happy to",
+      "construction": "être heureux de",
+      "structures": [
+        "être heureux de + infinitif",
+        "être heureux de + nom"
+      ],
+      "example": "Je suis heureux de vous voir.",
+      "translation": "I am happy to see you.",
+      "explanation": "être heureux de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je suis heureux ___ vous voir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je suis heureux à vous voir.",
+      "correction": "Je suis heureux de vous voir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-113",
+      "sourceId": "grammar-113",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "it is important to",
+      "construction": "il est important de",
+      "structures": [
+        "il est important de + infinitif"
+      ],
+      "example": "Il est important d’agir.",
+      "translation": "It is important to act.",
+      "explanation": "il est important de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Il est important ___ agir.",
+      "blankAnswer": "d'",
+      "incorrectSentence": "Il est important à agir.",
+      "correction": "Il est important d’agir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-114",
+      "sourceId": "grammar-114",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "the point is to",
+      "construction": "il s’agit de",
+      "structures": [
+        "il s’agit de + infinitif",
+        "il s’agit de + nom"
+      ],
+      "example": "Il s’agit de protéger la nature.",
+      "translation": "The point is to protect nature.",
+      "explanation": "il s’agit de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Il s’agit ___ protéger la nature.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Il s’agit à protéger la nature.",
+      "correction": "Il s’agit de protéger la nature.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-115",
+      "sourceId": "grammar-115",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "take time to",
+      "construction": "prendre le temps de",
+      "structures": [
+        "prendre le temps de + infinitif"
+      ],
+      "example": "Prenons le temps de réfléchir.",
+      "translation": "Let us take the time to think.",
+      "explanation": "prendre le temps de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Prenons le temps ___ réfléchir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Prenons le temps à réfléchir.",
+      "correction": "Prenons le temps de réfléchir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-116",
+      "sourceId": "grammar-116",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "spend time doing",
+      "construction": "passer du temps à",
+      "structures": [
+        "passer du temps à + infinitif"
+      ],
+      "example": "Je passe du temps à lire.",
+      "translation": "I spend time reading.",
+      "explanation": "passer du temps à requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-117",
+      "sourceId": "grammar-117",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "waste time doing",
+      "construction": "perdre du temps à",
+      "structures": [
+        "perdre du temps à + infinitif"
+      ],
+      "example": "Il perd du temps à hésiter.",
+      "translation": "He wastes time hesitating.",
+      "explanation": "perdre du temps à requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-118",
+      "sourceId": "grammar-118",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "intend to do",
+      "construction": "penser faire",
+      "structures": [
+        "penser + infinitif"
+      ],
+      "example": "Je pense partir demain.",
+      "translation": "I intend to leave tomorrow.",
+      "explanation": "penser faire is followed directly by an infinitive in this expression.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "expressions",
+        "no-preposition"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je pense ___ partir demain.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je pense de partir demain.",
+      "correction": "Je pense partir demain.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-119",
+      "sourceId": "grammar-119",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "remember to do",
+      "construction": "penser à faire",
+      "structures": [
+        "penser à + infinitif"
+      ],
+      "example": "Pense à appeler ta mère.",
+      "translation": "Remember to call your mother.",
+      "explanation": "penser à faire requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-120",
+      "sourceId": "grammar-120",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "come to do",
+      "construction": "venir faire",
+      "structures": [
+        "venir + infinitif"
+      ],
+      "example": "Je viens te voir.",
+      "translation": "I am coming to see you.",
+      "explanation": "venir faire is followed directly by an infinitive in this expression.",
+      "preposition": "none",
+      "tags": [
+        "grammar",
+        "expressions",
+        "no-preposition"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je viens te ___ voir.",
+      "blankAnswer": "no preposition",
+      "incorrectSentence": "Je viens te de voir.",
+      "correction": "Je viens te voir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-121",
+      "sourceId": "grammar-121",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "have just done",
+      "construction": "venir de faire",
+      "structures": [
+        "venir de + infinitif"
+      ],
+      "example": "Je viens de finir.",
+      "translation": "I have just finished.",
+      "explanation": "venir de faire requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Je viens ___ finir.",
+      "blankAnswer": "de",
+      "incorrectSentence": "Je viens à finir.",
+      "correction": "Je viens de finir.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-122",
+      "sourceId": "grammar-122",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "continue doing",
+      "construction": "continuer de",
+      "structures": [
+        "continuer de + infinitif",
+        "continuer à + infinitif"
+      ],
+      "example": "Elle continue de travailler.",
+      "translation": "She continues working.",
+      "explanation": "continuer de requires de before a following infinitive.",
+      "preposition": "de",
+      "tags": [
+        "grammar",
+        "expressions",
+        "de"
+      ],
+      "difficulty": 3,
+      "blankSentence": "Elle continue ___ travailler.",
+      "blankAnswer": "de",
+      "correction": "Elle continue de travailler.",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "id": "grammar-123",
+      "sourceId": "grammar-123",
+      "deckId": "grammar-expressions",
+      "category": "Grammar expressions and contrasts",
+      "meaning": "continue doing",
+      "construction": "continuer à",
+      "structures": [
+        "continuer à + infinitif",
+        "continuer de + infinitif"
+      ],
+      "example": "Elle continue à travailler.",
+      "translation": "She continues working.",
+      "explanation": "continuer à requires à before a following infinitive.",
+      "preposition": "à",
+      "tags": [
+        "grammar",
+        "expressions",
+        "à"
+      ],
+      "difficulty": 3,
+      "blankAnswer": "à",
+      "createdAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
+    }
+  ]
+}

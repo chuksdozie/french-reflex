@@ -16,7 +16,7 @@ function isDeck(value: unknown): value is Deck {
 }
 
 function isFlashcard(value: unknown): value is Flashcard {
-  return isObject(value) && typeof value.id === 'string' && typeof value.sourceId === 'string' && typeof value.deckId === 'string' && typeof value.category === 'string' && typeof value.meaning === 'string' && typeof value.construction === 'string' && typeof value.example === 'string' && typeof value.translation === 'string' && typeof value.explanation === 'string' && isStringArray(value.tags) && (value.difficulty === 1 || value.difficulty === 2 || value.difficulty === 3) && typeof value.createdAt === 'string' && typeof value.updatedAt === 'string'
+  return isObject(value) && typeof value.id === 'string' && typeof value.sourceId === 'string' && typeof value.deckId === 'string' && typeof value.category === 'string' && typeof value.meaning === 'string' && typeof value.construction === 'string' && isStringArray(value.structures) && value.structures.length > 0 && typeof value.example === 'string' && typeof value.translation === 'string' && typeof value.explanation === 'string' && isStringArray(value.tags) && (value.difficulty === 1 || value.difficulty === 2 || value.difficulty === 3) && typeof value.createdAt === 'string' && typeof value.updatedAt === 'string'
 }
 
 function validateManifest(value: unknown): ContentManifest {

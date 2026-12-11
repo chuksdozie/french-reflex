@@ -1,6 +1,6 @@
 import type { Card as FSRSCard } from 'ts-fsrs'
 
-export type PracticeMode = 'english-french' | 'french-english' | 'fill-blank' | 'spot-error' | 'sentence' | 'speaking'
+export type PracticeMode = 'english-french' | 'french-english' | 'recall-structure' | 'fill-blank' | 'spot-error' | 'sentence' | 'speaking'
 export type Theme = 'system' | 'light' | 'dark'
 export type RatingValue = 1 | 2 | 3 | 4
 
@@ -21,6 +21,7 @@ export interface Flashcard {
   category: string
   meaning: string
   construction: string
+  structures: string[]
   example: string
   translation: string
   explanation: string

@@ -5,7 +5,7 @@ import type { ContentDataset, Deck, Flashcard } from '../src/types.ts'
 
 const stamp='2026-01-01T00:00:00.000Z'
 const deck:Deck={id:'built-in',name:'Built in',description:'',color:'#000',createdAt:stamp,updatedAt:stamp,isSeed:true}
-const card=(number:number,builtIn=true):Flashcard=>({id:builtIn?`card-${number}`:`custom-${number}`,sourceId:builtIn?`source-${number}`:undefined,deckId:builtIn?deck.id:'custom-deck',category:'Test',meaning:`Meaning ${number}`,construction:`Construction ${number}`,example:`Example ${number}`,translation:`Translation ${number}`,explanation:'Explanation',tags:['test'],difficulty:1,createdAt:stamp,updatedAt:stamp})
+const card=(number:number,builtIn=true):Flashcard=>({id:builtIn?`card-${number}`:`custom-${number}`,sourceId:builtIn?`source-${number}`:undefined,deckId:builtIn?deck.id:'custom-deck',category:'Test',meaning:`Meaning ${number}`,construction:`Construction ${number}`,structures:[`Construction ${number} + infinitif`],example:`Example ${number}`,translation:`Translation ${number}`,explanation:'Explanation',tags:['test'],difficulty:1,createdAt:stamp,updatedAt:stamp})
 const dataset=(count:number):ContentDataset=>({schemaVersion:1,id:'core',version:3,decks:[deck],flashcards:Array.from({length:count},(_,index)=>card(index+1))})
 const merge=(existing:Flashcard[],updates:Flashcard[])=>{const byId=new Map(existing.map((item)=>[item.id,item]));for(const item of updates)byId.set(item.id,item);return [...byId.values()]}
 

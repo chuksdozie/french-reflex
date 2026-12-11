@@ -1,0 +1,986 @@
+[
+  {
+    "id": "grammar-001",
+    "category": "none",
+    "english": "want to",
+    "french": "vouloir",
+    "example": "Je veux progresser.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-002",
+    "category": "none",
+    "english": "can",
+    "french": "pouvoir",
+    "example": "Je peux venir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-003",
+    "category": "none",
+    "english": "must",
+    "french": "devoir",
+    "example": "Nous devons agir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-004",
+    "category": "none",
+    "english": "know how to",
+    "french": "savoir",
+    "example": "Elle sait conduire.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-005",
+    "category": "none",
+    "english": "like to",
+    "french": "aimer",
+    "example": "J’aime lire.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-006",
+    "category": "none",
+    "english": "love to",
+    "french": "adorer",
+    "example": "Il adore cuisiner.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-007",
+    "category": "none",
+    "english": "hate to",
+    "french": "détester",
+    "example": "Je déteste attendre.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-008",
+    "category": "none",
+    "english": "prefer to",
+    "french": "préférer",
+    "example": "Je préfère rester.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-009",
+    "category": "none",
+    "english": "wish to",
+    "french": "souhaiter",
+    "example": "Je souhaite participer.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-010",
+    "category": "none",
+    "english": "hope to",
+    "french": "espérer",
+    "example": "J’espère réussir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-011",
+    "category": "none",
+    "english": "going to",
+    "french": "aller",
+    "example": "Je vais étudier.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-012",
+    "category": "none",
+    "english": "come to",
+    "french": "venir",
+    "example": "Il vient nous aider.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-013",
+    "category": "none",
+    "english": "be necessary",
+    "french": "falloir",
+    "example": "Il faut réfléchir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-014",
+    "category": "none",
+    "english": "intend to",
+    "french": "compter",
+    "example": "Je compte partir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-015",
+    "category": "none",
+    "english": "dare to",
+    "french": "oser",
+    "example": "Elle ose parler.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-016",
+    "category": "none",
+    "english": "wish to",
+    "french": "désirer",
+    "example": "Je désire apprendre.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-017",
+    "category": "none",
+    "english": "intend to",
+    "french": "penser",
+    "example": "Je pense venir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-018",
+    "category": "none",
+    "english": "seem to",
+    "french": "sembler",
+    "example": "Il semble comprendre.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-019",
+    "category": "none",
+    "english": "appear to",
+    "french": "paraître",
+    "example": "Elle paraît hésiter.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-020",
+    "category": "none",
+    "english": "almost do",
+    "french": "faillir",
+    "example": "J’ai failli tomber.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-021",
+    "category": "none",
+    "english": "make / have done",
+    "french": "faire",
+    "example": "Cela fait réfléchir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-022",
+    "category": "none",
+    "english": "let",
+    "french": "laisser",
+    "example": "Laisse-moi parler.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-023",
+    "category": "none",
+    "english": "see someone do",
+    "french": "voir",
+    "example": "Je le vois courir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-024",
+    "category": "none",
+    "english": "hear someone do",
+    "french": "entendre",
+    "example": "Je l’entends chanter.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-025",
+    "category": "de",
+    "english": "risk",
+    "french": "risquer de",
+    "example": "Nous risquons d’oublier.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-026",
+    "category": "de",
+    "english": "try to",
+    "french": "essayer de",
+    "example": "J’essaie de comprendre.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-027",
+    "category": "de",
+    "english": "decide to",
+    "french": "décider de",
+    "example": "Il décide de partir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-028",
+    "category": "de",
+    "english": "avoid",
+    "french": "éviter de",
+    "example": "Évitons de gaspiller.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-029",
+    "category": "de",
+    "english": "stop",
+    "french": "arrêter de",
+    "example": "Il arrête de fumer.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-030",
+    "category": "de",
+    "english": "cease",
+    "french": "cesser de",
+    "example": "Elle cesse de parler.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-031",
+    "category": "de",
+    "english": "finish",
+    "french": "finir de",
+    "example": "Je finis de travailler.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-032",
+    "category": "de",
+    "english": "forget to",
+    "french": "oublier de",
+    "example": "J’oublie de répondre.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-033",
+    "category": "de",
+    "english": "refuse to",
+    "french": "refuser de",
+    "example": "Il refuse de payer.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-034",
+    "category": "de",
+    "english": "agree to",
+    "french": "accepter de",
+    "example": "Elle accepte de venir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-035",
+    "category": "de",
+    "english": "choose to",
+    "french": "choisir de",
+    "example": "Je choisis de rester.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-036",
+    "category": "de",
+    "english": "consider",
+    "french": "envisager de",
+    "example": "Nous envisageons de déménager.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-037",
+    "category": "de",
+    "english": "promise to",
+    "french": "promettre de",
+    "example": "Je promets de revenir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-038",
+    "category": "de",
+    "english": "regret",
+    "french": "regretter de",
+    "example": "Je regrette d’avoir menti.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-039",
+    "category": "de",
+    "english": "threaten to",
+    "french": "menacer de",
+    "example": "Il menace de partir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-040",
+    "category": "de",
+    "english": "attempt to",
+    "french": "tenter de",
+    "example": "Elle tente de négocier.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-041",
+    "category": "de",
+    "english": "deserve to",
+    "french": "mériter de",
+    "example": "Il mérite de gagner.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-042",
+    "category": "de",
+    "english": "allow oneself to",
+    "french": "se permettre de",
+    "example": "Je me permets de vous écrire.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-043",
+    "category": "de",
+    "english": "be content to",
+    "french": "se contenter de",
+    "example": "Il se contente d’observer.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-044",
+    "category": "de",
+    "english": "strive to",
+    "french": "s’efforcer de",
+    "example": "Je m’efforce de progresser.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-045",
+    "category": "de",
+    "english": "it is appropriate to",
+    "french": "il convient de",
+    "example": "Il convient de vérifier.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-046",
+    "category": "de",
+    "english": "suggest doing",
+    "french": "proposer de",
+    "example": "Je propose de reporter.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-047",
+    "category": "de",
+    "english": "dream of",
+    "french": "rêver de",
+    "example": "Elle rêve de voyager.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-048",
+    "category": "de",
+    "english": "hurry to",
+    "french": "se dépêcher de",
+    "example": "Dépêche-toi de finir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-049",
+    "category": "de",
+    "english": "neglect to",
+    "french": "négliger de",
+    "example": "Il néglige de vérifier.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-050",
+    "category": "de",
+    "english": "have just done",
+    "french": "venir de",
+    "example": "Je viens de manger.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-051",
+    "category": "de",
+    "english": "remember doing",
+    "french": "se souvenir de",
+    "example": "Je me souviens d’avoir appelé.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-052",
+    "category": "de",
+    "english": "refrain from",
+    "french": "s’abstenir de",
+    "example": "Il s’abstient de commenter.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-053",
+    "category": "de",
+    "english": "pretend to",
+    "french": "faire semblant de",
+    "example": "Il fait semblant de dormir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-054",
+    "category": "a",
+    "english": "learn to",
+    "french": "apprendre à",
+    "example": "J’apprends à parler.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-055",
+    "category": "a",
+    "english": "begin to",
+    "french": "commencer à",
+    "example": "Il commence à pleuvoir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-056",
+    "category": "a",
+    "english": "seek to",
+    "french": "chercher à",
+    "example": "Je cherche à comprendre.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-057",
+    "category": "a",
+    "english": "succeed in",
+    "french": "réussir à",
+    "example": "Elle réussit à convaincre.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-058",
+    "category": "a",
+    "english": "manage to",
+    "french": "parvenir à",
+    "example": "Nous parvenons à avancer.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-059",
+    "category": "a",
+    "english": "manage to",
+    "french": "arriver à",
+    "example": "J’arrive à comprendre.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-060",
+    "category": "a",
+    "english": "hesitate to",
+    "french": "hésiter à",
+    "example": "Il hésite à répondre.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-061",
+    "category": "a",
+    "english": "continue to",
+    "french": "continuer à",
+    "example": "Je continue à étudier.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-062",
+    "category": "a",
+    "english": "contribute to",
+    "french": "contribuer à",
+    "example": "Cela contribue à réduire les coûts.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-063",
+    "category": "a",
+    "english": "get used to",
+    "french": "s’habituer à",
+    "example": "Je m’habitue à parler.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-064",
+    "category": "a",
+    "english": "prepare to",
+    "french": "se préparer à",
+    "example": "Elle se prépare à partir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-065",
+    "category": "a",
+    "english": "give up",
+    "french": "renoncer à",
+    "example": "Il renonce à voyager.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-066",
+    "category": "a",
+    "english": "commit to",
+    "french": "s’engager à",
+    "example": "Nous nous engageons à agir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-067",
+    "category": "a",
+    "english": "ensure",
+    "french": "veiller à",
+    "example": "Veillons à respecter les règles.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-068",
+    "category": "a",
+    "english": "tend to",
+    "french": "tendre à",
+    "example": "Cela tend à disparaître.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-069",
+    "category": "a",
+    "english": "consist in",
+    "french": "consister à",
+    "example": "Le but consiste à informer.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-070",
+    "category": "a",
+    "english": "be keen to",
+    "french": "tenir à",
+    "example": "Je tiens à vous remercier.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-071",
+    "category": "a",
+    "english": "aspire to",
+    "french": "aspirer à",
+    "example": "Elle aspire à réussir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-072",
+    "category": "a",
+    "english": "aim to",
+    "french": "viser à",
+    "example": "Cette mesure vise à aider.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-073",
+    "category": "a",
+    "english": "remember to",
+    "french": "penser à",
+    "example": "Pense à fermer la porte.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-074",
+    "category": "a",
+    "english": "be used to",
+    "french": "servir à",
+    "example": "Cela sert à mesurer.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-075",
+    "category": "a",
+    "english": "start doing",
+    "french": "se mettre à",
+    "example": "Il se met à rire.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-076",
+    "category": "a",
+    "english": "expect to",
+    "french": "s’attendre à",
+    "example": "Je m’attends à réussir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-077",
+    "category": "a",
+    "english": "be about to",
+    "french": "s’apprêter à",
+    "example": "Elle s’apprête à sortir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-078",
+    "category": "a",
+    "english": "consent to",
+    "french": "consentir à",
+    "example": "Il consent à négocier.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-079",
+    "category": "a",
+    "english": "make up one’s mind to",
+    "french": "se décider à",
+    "example": "Il se décide à agir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-080",
+    "category": "a",
+    "english": "have fun doing",
+    "french": "s’amuser à",
+    "example": "Ils s’amusent à dessiner.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-081",
+    "category": "a",
+    "english": "have to",
+    "french": "avoir à",
+    "example": "J’ai à terminer ce dossier.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-082",
+    "category": "person",
+    "english": "help someone to",
+    "french": "aider qqn à",
+    "example": "Je l’aide à comprendre.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-083",
+    "category": "person",
+    "english": "encourage someone to",
+    "french": "encourager qqn à",
+    "example": "Je l’encourage à lire.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-084",
+    "category": "person",
+    "english": "urge someone to",
+    "french": "inciter qqn à",
+    "example": "On les incite à voter.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-085",
+    "category": "person",
+    "english": "force someone to",
+    "french": "obliger qqn à",
+    "example": "On les oblige à venir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-086",
+    "category": "person",
+    "english": "allow someone to",
+    "french": "autoriser qqn à",
+    "example": "Je l’autorise à sortir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-087",
+    "category": "person",
+    "english": "invite someone to",
+    "french": "inviter qqn à",
+    "example": "Je l’invite à participer.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-088",
+    "category": "person",
+    "english": "lead someone to",
+    "french": "amener qqn à",
+    "example": "Cela nous amène à réfléchir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-089",
+    "category": "person",
+    "english": "push someone to",
+    "french": "pousser qqn à",
+    "example": "Cela le pousse à agir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-090",
+    "category": "person",
+    "english": "enable someone to",
+    "french": "permettre à qqn de",
+    "example": "Cela lui permet de progresser.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-091",
+    "category": "person",
+    "english": "advise someone to",
+    "french": "conseiller à qqn de",
+    "example": "Je lui conseille de lire.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-092",
+    "category": "person",
+    "english": "ask someone to",
+    "french": "demander à qqn de",
+    "example": "Je lui demande de venir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-093",
+    "category": "person",
+    "english": "forbid someone to",
+    "french": "interdire à qqn de",
+    "example": "On leur interdit de fumer.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-094",
+    "category": "person",
+    "english": "tell someone to",
+    "french": "dire à qqn de",
+    "example": "Je lui dis de partir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-095",
+    "category": "person",
+    "english": "order someone to",
+    "french": "ordonner à qqn de",
+    "example": "Il leur ordonne de sortir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-096",
+    "category": "person",
+    "english": "suggest to someone",
+    "french": "proposer à qqn de",
+    "example": "Je lui propose de venir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-097",
+    "category": "person",
+    "english": "teach someone to",
+    "french": "apprendre à qqn à",
+    "example": "Je lui apprends à nager.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-098",
+    "category": "person",
+    "english": "prevent someone from",
+    "french": "empêcher qqn de",
+    "example": "Cela l’empêche de dormir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-099",
+    "category": "person",
+    "english": "convince someone to",
+    "french": "convaincre qqn de",
+    "example": "Je le convaincs de rester.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-100",
+    "category": "person",
+    "english": "persuade someone to",
+    "french": "persuader qqn de",
+    "example": "Elle le persuade de venir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-101",
+    "category": "person",
+    "english": "request someone to",
+    "french": "prier qqn de",
+    "example": "Je vous prie de patienter.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-102",
+    "category": "person",
+    "english": "thank someone for",
+    "french": "remercier qqn de",
+    "example": "Je vous remercie d’être venu.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-103",
+    "category": "person",
+    "english": "accuse someone of",
+    "french": "accuser qqn de",
+    "example": "On l’accuse d’avoir menti.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-104",
+    "category": "expressions",
+    "english": "need to",
+    "french": "avoir besoin de",
+    "example": "J’ai besoin de dormir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-105",
+    "category": "expressions",
+    "english": "feel like",
+    "french": "avoir envie de",
+    "example": "J’ai envie de sortir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-106",
+    "category": "expressions",
+    "english": "be afraid to",
+    "french": "avoir peur de",
+    "example": "Il a peur d’échouer.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-107",
+    "category": "expressions",
+    "english": "tend to",
+    "french": "avoir tendance à",
+    "example": "On a tendance à oublier.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-108",
+    "category": "expressions",
+    "english": "struggle to",
+    "french": "avoir du mal à",
+    "example": "J’ai du mal à parler.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-109",
+    "category": "expressions",
+    "english": "be capable of",
+    "french": "être capable de",
+    "example": "Je suis capable de réussir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-110",
+    "category": "expressions",
+    "english": "be ready to",
+    "french": "être prêt à",
+    "example": "Je suis prêt à partir.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-111",
+    "category": "expressions",
+    "english": "have to",
+    "french": "être obligé de",
+    "example": "Je suis obligé de partir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-112",
+    "category": "expressions",
+    "english": "be happy to",
+    "french": "être heureux de",
+    "example": "Je suis heureux de vous voir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-113",
+    "category": "expressions",
+    "english": "it is important to",
+    "french": "il est important de",
+    "example": "Il est important d’agir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-114",
+    "category": "expressions",
+    "english": "the point is to",
+    "french": "il s’agit de",
+    "example": "Il s’agit de protéger la nature.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-115",
+    "category": "expressions",
+    "english": "take time to",
+    "french": "prendre le temps de",
+    "example": "Prenons le temps de réfléchir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-116",
+    "category": "expressions",
+    "english": "spend time doing",
+    "french": "passer du temps à",
+    "example": "Je passe du temps à lire.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-117",
+    "category": "expressions",
+    "english": "waste time doing",
+    "french": "perdre du temps à",
+    "example": "Il perd du temps à hésiter.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-118",
+    "category": "expressions",
+    "english": "intend to do",
+    "french": "penser faire",
+    "example": "Je pense partir demain.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-119",
+    "category": "expressions",
+    "english": "remember to do",
+    "french": "penser à faire",
+    "example": "Pense à appeler ta mère.",
+    "preposition": "à"
+  },
+  {
+    "id": "grammar-120",
+    "category": "expressions",
+    "english": "come to do",
+    "french": "venir faire",
+    "example": "Je viens te voir.",
+    "preposition": "none"
+  },
+  {
+    "id": "grammar-121",
+    "category": "expressions",
+    "english": "have just done",
+    "french": "venir de faire",
+    "example": "Je viens de finir.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-122",
+    "category": "expressions",
+    "english": "continue doing",
+    "french": "continuer de",
+    "example": "Elle continue de travailler.",
+    "preposition": "de"
+  },
+  {
+    "id": "grammar-123",
+    "category": "expressions",
+    "english": "continue doing",
+    "french": "continuer à",
+    "example": "Elle continue à travailler.",
+    "preposition": "à"
+  }
+]

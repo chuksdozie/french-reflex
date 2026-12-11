@@ -8,9 +8,10 @@ interface GrammarSourceItem {
   french: string
   example: string
   preposition: 'none' | 'de' | 'à'
+  structures: string[]
 }
 
-export const GRAMMAR_SEED_VERSION = 2
+export const GRAMMAR_SEED_VERSION = 3
 const seededAt = '2026-12-11T00:00:00.000Z'
 
 const deckConfig = {
@@ -77,11 +78,12 @@ function exercises(item: GrammarSourceItem) {
 }
 
 const source = grammarSource as GrammarSourceItem[]
-if (source.length !== 123 || translations.length !== source.length) throw new Error('Grammar seed must contain exactly 123 enriched constructions.')
+const structureCount = source.reduce((total,item)=>total+item.structures.length,0)
+if (source.length !== 123 || structureCount !== 191 || translations.length !== source.length) throw new Error('Grammar seed must contain exactly 123 cards and 191 structures.')
 
 export const grammarCards: Flashcard[] = source.map((item, index) => ({
   id:item.id, sourceId:item.id, deckId:deckConfig[item.category].id, category:categoryNames[item.category],
-  meaning:item.english, construction:item.french, example:item.example, translation:translations[index], explanation:explanation(item),
+  meaning:item.english, construction:item.french, structures:item.structures, example:item.example, translation:translations[index], explanation:explanation(item),
   preposition:item.preposition, tags:['grammar', item.category, item.preposition === 'none' ? 'no-preposition' : item.preposition],
   difficulty:item.category === 'none' ? 1 : item.category === 'person' || item.category === 'expressions' ? 3 : 2,
   ...exercises(item), createdAt:seededAt, updatedAt:seededAt,

@@ -24,7 +24,7 @@ pnpm preview
 ## Features
 
 - Responsive dashboard with live totals, due cards, mastery, daily goal, streak, and category progress
-- Six modes: English → French, French → English, fill in the blank, spot the error, sentence construction, and speaking prompts
+- Seven modes: English → French, French → English, recall the structure, fill in the blank, spot the error, sentence construction, and speaking prompts
 - FSRS scheduling with Again, Hard, Good, and Easy ratings
 - Scheduled sessions and a free-practice option that leaves scheduling untouched
 - Keyboard controls: Space to reveal, arrows to navigate, and 1–4 to rate
@@ -75,11 +75,11 @@ Built-in cards have stable source IDs. Content updates upsert those records in p
 Open a deck and import UTF-8 CSV with this header:
 
 ```csv
-category,meaning,construction,example,translation,explanation,preposition,tags,difficulty
-Verbs followed by À,To manage to finish,Arriver à terminer,Vous arriverez à terminer.,You will manage to finish.,Arriver à expresses success.,à,verb|à,1
+category,meaning,construction,structures,example,translation,explanation,preposition,tags,difficulty
+Verbs followed by À,To manage to finish,Arriver à terminer,arriver à + infinitif,Vous arriverez à terminer.,You will manage to finish.,Arriver à expresses success.,à,verb|à,1
 ```
 
-Tags use `|`; difficulty is `1`, `2`, or `3`. The lightweight parser supports quoted, single-line records.
+Structures and tags use `|`; difficulty is `1`, `2`, or `3`. The lightweight parser supports quoted, single-line records.
 
 ### JSON cards
 
@@ -107,7 +107,7 @@ Restore upserts records and does not erase unrelated local records first.
 
 ## Grammar dataset
 
-The five seeded grammar decks contain all 123 constructions from `src/data/french-reflex-grammar.json`, enriched with English example translations, concise explanations, and practice exercises. The versioned migration adopts matching legacy starter cards in place, preserving their IDs and associated review history while preventing duplicate constructions. New canonical cards use stable `grammar-###` source IDs.
+The five seeded grammar decks contain all 123 cards and 191 grammatical structures from `src/data/french-reflex-grammar.json`, enriched with English example translations, concise explanations, and practice exercises. The versioned migration adopts matching legacy cards in place, preserving their IDs and associated review history while preventing duplicates. New canonical cards use stable `grammar-###` source IDs.
 
 ## Publishing updates
 
@@ -125,7 +125,7 @@ Static content is published through:
 
 ```text
 public/content/manifest.json
-public/content/decks/grammar-v2.json
+public/content/decks/grammar-v3.json
 ```
 
 To publish a new content version:

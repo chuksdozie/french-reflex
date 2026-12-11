@@ -51,7 +51,11 @@ export async function initializeDatabase() {
       if (!existing) return canonical
       return { ...canonical, id:existing.id, createdAt:existing.createdAt }
     })
-    await db.flashcards.bulkPut(migratedCards)
+    const migratedIds = new Set(migratedCards.map((card) => card.id))
+    const backfilledCards = existingCards
+      .filter((card) => !migratedIds.has(card.id) && !Array.isArray(card.structures))
+      .map((card) => ({ ...card, structures:card.construction ? [card.construction] : [], updatedAt:new Date().toISOString() }))
+    await db.flashcards.bulkPut([...backfilledCards, ...migratedCards])
     await db.settings.put({ ...defaultSettings, ...settings, seedVersion:GRAMMAR_SEED_VERSION })
   })
 }

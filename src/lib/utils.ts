@@ -54,9 +54,11 @@ export function parseCsv(source: string, deckId: string): Flashcard[] {
   const now = new Date().toISOString()
   return lines.filter(Boolean).map((line, index) => {
     const parts = line.match(/("[^"]*(?:""[^"]*)*"|[^,]*)(?:,|$)/g)?.map((item) => item.replace(/,$/, '').replace(/""/g, '"')) ?? []
+    const construction = value(parts,'construction')
+    const structures = value(parts,'structures').split('|').map((item)=>item.trim()).filter(Boolean)
     return {
       id: crypto.randomUUID(), deckId, category: value(parts,'category') || 'Imported',
-      meaning: value(parts,'meaning'), construction: value(parts,'construction'), example: value(parts,'example'),
+      meaning: value(parts,'meaning'), construction, structures:structures.length ? structures : construction ? [construction] : [], example: value(parts,'example'),
       translation: value(parts,'translation'), explanation: value(parts,'explanation'),
       preposition: value(parts,'preposition') || undefined, tags: value(parts,'tags').split('|').filter(Boolean),
       difficulty: Math.min(3, Math.max(1, Number(value(parts,'difficulty')) || 1)) as 1|2|3,
@@ -67,5 +69,5 @@ export function parseCsv(source: string, deckId: string): Flashcard[] {
 
 export const modeLabels = {
   'english-french':'English → French', 'french-english':'French → English', 'fill-blank':'Fill in the blank',
-  'spot-error':'Spot the error', sentence:'Build a sentence', speaking:'Speaking practice',
+  'recall-structure':'Recall the structure', 'spot-error':'Spot the error', sentence:'Build a sentence', speaking:'Speaking practice',
 } as const

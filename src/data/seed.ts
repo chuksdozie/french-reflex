@@ -12,7 +12,7 @@ export const seedDeck: Deck = {
   isSeed: true,
 }
 
-type SeedCard = Omit<Flashcard, 'id' | 'deckId' | 'createdAt' | 'updatedAt'>
+type SeedCard = Omit<Flashcard, 'id' | 'deckId' | 'structures' | 'createdAt' | 'updatedAt'>
 
 const cards: SeedCard[] = [
   { category:'Verbs followed by DE', meaning:'To risk forgetting', construction:"Risquer d'oublier", example:'Nous risquons d’oublier nos traditions.', translation:'We risk forgetting our traditions.', explanation:"Risquer is followed by de before an infinitive. De contracts to d’ before a vowel.", preposition:'de', tags:['verb','infinitive','de'], difficulty:1, blankSentence:'Nous risquons ___ oublier nos traditions.', blankAnswer:"d'", incorrectSentence:'Nous risquons à oublier nos traditions.', correction:'Nous risquons d’oublier nos traditions.' },
@@ -37,6 +37,7 @@ const cards: SeedCard[] = [
 
 export const seedCards: Flashcard[] = cards.map((card, index) => ({
   ...card,
+  structures: [card.construction],
   id: `starter-${String(index + 1).padStart(3, '0')}`,
   deckId: seedDeck.id,
   createdAt: now,
