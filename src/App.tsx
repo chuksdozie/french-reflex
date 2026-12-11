@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react'
-import { createBrowserRouter, Navigate, Outlet, RouterProvider, useLocation } from 'react-router-dom'
+import { createBrowserRouter, Navigate, NavLink, Outlet, RouterProvider, useLocation } from 'react-router-dom'
 import { AlertCircle, BarChart3, BookOpen, Brain, Home, Menu, Settings as SettingsIcon, X } from 'lucide-react'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, initializeDatabase } from './lib/db'
@@ -24,12 +24,12 @@ function AppShell() {
   const settings = useLiveQuery(() => db.settings.get('settings'))
   const [open, setOpen] = useState(false)
   useEffect(() => { document.documentElement.dataset.theme = settings?.theme ?? 'system' }, [settings?.theme])
-  return <div className="app-shell">
+  return <div className={`app-shell ${location.pathname.startsWith('/practice')?'practice-route':''}`}>
     <aside className={`sidebar ${open ? 'is-open' : ''}`}>
       <div className="brand"><span className="brand-mark">FR</span><span><strong>French Reflex</strong><small>Make French automatic.</small></span></div>
       <button className="icon-button sidebar-close" onClick={() => setOpen(false)} aria-label="Close menu"><X size={22}/></button>
       <nav className="side-nav" aria-label="Main navigation">
-        {navigation.map(({to,label,icon:Icon}) => <a key={to} href={to} className={location.pathname.startsWith(to) ? 'active' : ''}><Icon size={19}/><span>{label}</span></a>)}
+        {navigation.map(({to,label,icon:Icon}) => <NavLink key={to} to={to} className={({isActive})=>isActive?'active':''} onClick={()=>setOpen(false)}><Icon size={19}/><span>{label}</span></NavLink>)}
       </nav>
       <div className="sidebar-card"><Brain size={22}/><strong>Build the reflex</strong><p>Consistency beats intensity. A few focused reviews every day will compound.</p></div>
     </aside>
@@ -39,7 +39,7 @@ function AppShell() {
       <Outlet/>
     </main>
     <nav className="bottom-nav" aria-label="Mobile navigation">
-      {navigation.map(({to,label,icon:Icon}) => <a key={to} href={to} className={location.pathname.startsWith(to) ? 'active' : ''}><Icon size={20}/><span>{label}</span></a>)}
+      {navigation.map(({to,label,icon:Icon}) => <NavLink key={to} to={to} className={({isActive})=>isActive?'active':''}><Icon size={20}/><span>{label}</span></NavLink>)}
     </nav>
   </div>
 }

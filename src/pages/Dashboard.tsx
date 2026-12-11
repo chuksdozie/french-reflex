@@ -4,6 +4,7 @@ import { db, isDue } from '../lib/db'
 import { categoryColor } from '../lib/utils'
 import { PageHeader, Ring } from '../components/UI'
 import { calculateStreak, localDateKey } from '../lib/streak'
+import { Link } from 'react-router-dom'
 
 export function Dashboard() {
   const data = useLiveQuery(async () => {
@@ -25,9 +26,9 @@ export function Dashboard() {
   const goal = data.settings?.dailyGoal ?? 20
   const progress = Math.min(100,(data.todayLogs.length/goal)*100)
   return <section className="page">
-    <PageHeader eyebrow="Your learning space" title="Bonjour, prêt à progresser ?" description="Every review strengthens the pathways that make French feel natural." action={<a className="primary-button desktop-action" href="/practice">Start practice <ArrowRight size={18}/></a>}/>
+    <PageHeader eyebrow="Your learning space" title="Bonjour, prêt à progresser ?" description="Every review strengthens the pathways that make French feel natural." action={<Link className="primary-button desktop-action" to="/practice">Start practice <ArrowRight size={18}/></Link>}/>
     <div className="dashboard-hero">
-      <div><span className="hero-label"><Zap size={15}/> Today’s focus</span><h2>{data.unfinished?'Continue where you left off':data.due ? `${data.due} cards are ready for review` : 'You’re all caught up'}</h2><p>{data.unfinished?`${data.unfinished.reviewed} of ${data.unfinished.total} cards completed in your last session.`:data.due ? 'A focused session now will keep your memory curve on track.' : 'Try a free-practice mode to keep building fluency.'}</p><a className="hero-button" href={data.unfinished?`/practice?resume=${data.unfinished.id}`:'/practice'}>{data.unfinished?'Continue session':data.due ? 'Review due cards' : 'Free practice'} <ArrowRight size={18}/></a></div>
+      <div><span className="hero-label"><Zap size={15}/> Today’s focus</span><h2>{data.unfinished?'Continue where you left off':data.due ? `${data.due} cards are ready for review` : 'You’re all caught up'}</h2><p>{data.unfinished?`${data.unfinished.reviewed} of ${data.unfinished.total} cards completed in your last session.`:data.due ? 'A focused session now will keep your memory curve on track.' : 'Try a free-practice mode to keep building fluency.'}</p><Link className="hero-button" to={data.unfinished?`/practice?resume=${data.unfinished.id}`:'/practice'}>{data.unfinished?'Continue session':data.due ? 'Review due cards' : 'Free practice'} <ArrowRight size={18}/></Link></div>
       <Ring value={progress} label={`${data.todayLogs.length} / ${goal} today`}/>
     </div>
     <div className="stats-grid">
@@ -37,12 +38,12 @@ export function Dashboard() {
       <Stat icon={<Clock3/>} label="Due now" value={data.due} tone="orange"/>
     </div>
     <div className="dashboard-grid">
-      <div className="panel"><div className="panel-heading"><div><span className="section-kicker">Keep moving</span><h2>Quick practice</h2></div><a href="/practice">View all</a></div>
-        <div className="quick-actions"><a href="/practice"><span className="quick-icon violet"><Brain/></span><span><strong>Smart review</strong><small>Due cards, prioritised by FSRS</small></span><ArrowRight/></a><a href="/practice"><span className="quick-icon coral"><Target/></span><span><strong>Practise mistakes</strong><small>{data.states.filter((s) => s.difficult).length} difficult cards waiting</small></span><ArrowRight/></a></div>
+      <div className="panel"><div className="panel-heading"><div><span className="section-kicker">Keep moving</span><h2>Quick practice</h2></div><Link to="/practice">View all</Link></div>
+        <div className="quick-actions"><Link to="/practice"><span className="quick-icon violet"><Brain/></span><span><strong>Smart review</strong><small>Due cards, prioritised by FSRS</small></span><ArrowRight/></Link><Link to="/practice"><span className="quick-icon coral"><Target/></span><span><strong>Practise mistakes</strong><small>{data.states.filter((s) => s.difficult).length} difficult cards waiting</small></span><ArrowRight/></Link></div>
       </div>
       <div className="panel streak-panel"><div className="panel-heading"><div><span className="section-kicker">Momentum</span><h2>Daily streak</h2></div><span className="flame"><Flame/></span></div><div className="streak-number"><strong>{data.streak.current}</strong><span>day{data.streak.current === 1 ? '' : 's'}</span></div><p>Longest streak: {data.streak.longest} day{data.streak.longest === 1 ? '' : 's'}. Show up today to keep building momentum.</p></div>
     </div>
-    <div className="panel category-panel"><div className="panel-heading"><div><span className="section-kicker">Coverage</span><h2>Progress by category</h2></div><a href="/progress">Full report</a></div>
+    <div className="panel category-panel"><div className="panel-heading"><div><span className="section-kicker">Coverage</span><h2>Progress by category</h2></div><Link to="/progress">Full report</Link></div>
       <div className="category-list">{data.categories.slice(0,6).map((category) => <div className="category-row" key={category.name}><span className="category-dot" style={{background:categoryColor(category.name)}}/><div><strong>{category.name}</strong><small>{category.studied} of {category.total} studied</small></div><div className="progress-track"><span style={{width:`${category.progress}%`,background:categoryColor(category.name)}}/></div><b>{category.progress}%</b></div>)}</div>
     </div>
   </section>
