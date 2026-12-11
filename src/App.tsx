@@ -1,122 +1,60 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import { lazy, Suspense, useEffect, useState } from 'react'
+import { createBrowserRouter, Navigate, Outlet, RouterProvider, useLocation } from 'react-router-dom'
+import { AlertCircle, BarChart3, BookOpen, Brain, Home, Menu, Settings as SettingsIcon, X } from 'lucide-react'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db, initializeDatabase } from './lib/db'
+import { UpdateProvider } from './components/UpdateManager'
 import './App.css'
 
-function App() {
-  const [count, setCount] = useState(0)
+const Dashboard=lazy(()=>import('./pages/Dashboard').then((module)=>({default:module.Dashboard})))
+const Decks=lazy(()=>import('./pages/Decks').then((module)=>({default:module.Decks})))
+const Practice=lazy(()=>import('./pages/Practice').then((module)=>({default:module.Practice})))
+const Progress=lazy(()=>import('./pages/Progress').then((module)=>({default:module.Progress})))
+const Settings=lazy(()=>import('./pages/Settings').then((module)=>({default:module.Settings})))
+const load=(page:React.ReactNode)=><Suspense fallback={<div className="page"><div className="skeleton hero-skeleton"/></div>}>{page}</Suspense>
 
-  return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+const navigation = [
+  { to:'/dashboard', label:'Dashboard', icon:Home }, { to:'/decks', label:'Decks', icon:BookOpen },
+  { to:'/practice', label:'Practice', icon:Brain }, { to:'/progress', label:'Progress', icon:BarChart3 },
+  { to:'/settings', label:'Settings', icon:SettingsIcon },
+]
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+function AppShell() {
+  const location = useLocation()
+  const settings = useLiveQuery(() => db.settings.get('settings'))
+  const [open, setOpen] = useState(false)
+  useEffect(() => { document.documentElement.dataset.theme = settings?.theme ?? 'system' }, [settings?.theme])
+  return <div className="app-shell">
+    <aside className={`sidebar ${open ? 'is-open' : ''}`}>
+      <div className="brand"><span className="brand-mark">FR</span><span><strong>French Reflex</strong><small>Make French automatic.</small></span></div>
+      <button className="icon-button sidebar-close" onClick={() => setOpen(false)} aria-label="Close menu"><X size={22}/></button>
+      <nav className="side-nav" aria-label="Main navigation">
+        {navigation.map(({to,label,icon:Icon}) => <a key={to} href={to} className={location.pathname.startsWith(to) ? 'active' : ''}><Icon size={19}/><span>{label}</span></a>)}
+      </nav>
+      <div className="sidebar-card"><Brain size={22}/><strong>Build the reflex</strong><p>Consistency beats intensity. A few focused reviews every day will compound.</p></div>
+    </aside>
+    {open && <button className="scrim" onClick={() => setOpen(false)} aria-label="Close navigation"/>}
+    <main className="main-content">
+      <header className="mobile-header"><button className="icon-button" onClick={() => setOpen(true)} aria-label="Open menu"><Menu/></button><div className="mobile-brand"><span className="brand-mark">FR</span><strong>French Reflex</strong></div><span className="header-spacer"/></header>
+      <Outlet/>
+    </main>
+    <nav className="bottom-nav" aria-label="Mobile navigation">
+      {navigation.map(({to,label,icon:Icon}) => <a key={to} href={to} className={location.pathname.startsWith(to) ? 'active' : ''}><Icon size={20}/><span>{label}</span></a>)}
+    </nav>
+  </div>
 }
 
+const router = createBrowserRouter([{ path:'/', element:<AppShell/>, children:[
+    { index:true, element:<Navigate to="/dashboard" replace/> }, { path:'dashboard', element:load(<Dashboard/>) },
+    { path:'decks', element:load(<Decks/>) }, { path:'practice', element:load(<Practice/>) }, { path:'progress', element:load(<Progress/>) },
+    { path:'settings', element:load(<Settings/>) }, { path:'*', element:<Navigate to="/dashboard" replace/> },
+]}])
+
+function App() {
+  const [status, setStatus] = useState<'loading'|'ready'|'error'>('loading')
+  useEffect(() => { initializeDatabase().then(() => setStatus('ready')).catch(() => setStatus('error')) }, [])
+  if (status === 'loading') return <div className="boot"><span className="brand-mark">FR</span><p>Preparing your study space…</p></div>
+  if (status === 'error') return <div className="boot"><AlertCircle/><h1>We couldn’t open your study data</h1><p>Check that IndexedDB is available, then reload the page.</p><button className="primary-button" onClick={() => window.location.reload()}>Reload</button></div>
+  return <UpdateProvider><RouterProvider router={router}/></UpdateProvider>
+}
 export default App

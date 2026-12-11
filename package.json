@@ -1,12 +1,14 @@
 {
   "name": "french-reflex",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "generate:content": "node --experimental-strip-types scripts/generate-content.mjs",
+    "build": "pnpm generate:content && tsc -b && vite build",
     "lint": "eslint .",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -19,6 +21,7 @@
     "react-router-dom": "^7.18.7",
     "tailwindcss": "^4.3.5",
     "ts-fsrs": "^6.0.1",
+    "workbox-window": "^7.4.1",
     "zustand": "^5.1.0"
   },
   "devDependencies": {

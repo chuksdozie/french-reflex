@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 2,
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "datasets": [
+    {
+      "id": "grammar-core",
+      "version": 2,
+      "url": "./decks/grammar-v2.json",
+      "sha256": "f7f275e26145067b994e86b56c4942ffb75a92578a0f124601709ac8d5a49a11",
+      "count": 123
+    }
+  ]
+}
